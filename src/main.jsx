@@ -8,6 +8,10 @@ registerSW({
   immediate: true,
 });
 
+window.addEventListener("beforeinstallprompt", () => {
+    console.log("Installable");
+});
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />
